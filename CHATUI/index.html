@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Chat UI</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+</head>
+
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <button class="new-chat"><i class="fa fa-plus"></i> New Chat</button>
+
+    <div class="history">
+      <p class="active">💬 AI Assistant</p>
+      <p>🌦 Weather App</p>
+      <p>💻 Coding Help</p>
+    </div>
+
+    <div class="profile">
+      <i class="fa fa-user"></i>
+      <span>Srinivas Reddy</span>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="chat">
+
+    <!-- Top -->
+    <header class="topbar">
+      <h3>🤖 AI Chat</h3>
+    </header>
+
+    <!-- Messages -->
+    <section id="messages" class="messages"></section>
+
+    <!-- Typing -->
+    <div id="typing" class="typing hidden">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Suggestions -->
+<div class="suggestions">
+  <button onclick="quickSend('Explain AI in simple terms')">🤖 Explain AI</button>
+  <button onclick="quickSend('Write a Python program for prime numbers')">💻 Python Code</button>
+  <button onclick="quickSend('Give me UI design tips')">🎨 UI Tips</button>
+  <button onclick="quickSend('How to prepare for coding interviews?')">📚 Interview Prep</button>
+</div>
+
+    <!-- Input -->
+    <div class="input-box">
+      <input type="text" id="input" placeholder="Send a message..." />
+      <button onclick="sendMessage()"><i class="fa fa-paper-plane"></i></button>
+    </div>
+
+  </main>
+</div>
+
+<script src="chat.js"></script>
+</body>
+</html>
